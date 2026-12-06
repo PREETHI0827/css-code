@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#wrapper{
+    /* width: 500px; */
+    /* height: 500px;
+    width: 50%; */
+    /* height: 50%; */
+    width: 100vw;
+    height: 100vh;
+    /* background-color: darkslateblue; */
+    font-size: 20px;
+}
+html{
+    font-size: 20px;
+}
+span{
+    /* width: 250px;
+    height: 250px; */
+    /* display: inline-block;
+     width: 40%;
+    height: 50%; 
+    background-color: aqua; */
+}
+section{
+    font-size:4rem ;
+}
+
+p{
+    font-size: 4rem;
+}

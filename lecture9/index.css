@@ -1,0 +1,58 @@
+/* p {
+    color:rgb(133, 48, 48);
+}
+span {
+    color: #8a2be2;
+}
+h3 , h4 {
+    color: brown;
+}
+.preethi {
+    color: blue;
+}
+#preeth { 
+    color: chartreuse;
+
+} */
+/* *{
+    color:grey;
+} */
+ /* div > p {
+    color: blue;
+}  */
+  /* a + p {
+    color: blue;
+  } */
+   a ~  p {
+    color: blue;
+}
+h3:hover{
+    color: brown;
+}
+
+/* li:hover{
+    color: crimson;
+} */
+
+/* li:last-child{
+    color: crimson;
+} */
+
+li:nth-child(2n){
+    color: greenyellow;
+}
+
+h4::after {
+    content: "preeth";
+}
+
+h4::before {
+    content: "P";
+}
+h4::first-letter{
+    color:chartreuse;
+}
+li::selection{
+    color: red;
+    background-color: purple;
+}

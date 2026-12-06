@@ -1,0 +1,59 @@
+#preethi {
+    font-family:"Syne Tactile";
+}
+.syne-tactile-regular {
+  font-family: "Syne Tactile", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#shashi{
+    font-size: 100px ;
+    text-shadow: 1px 1px 10px red;
+}
+p{
+    font-size: 24px;
+    font-weight: bolder;
+}
+#aahna{
+    font-style: italic;
+}
+em{
+    font-style: normal;
+}
+#lakshmi{
+    font-variant:small-caps;
+}
+h3{
+    line-height:1.5;
+    letter-spacing: 2px;
+    word-spacing: 20px;
+}
+#reddy{
+    text-align: center;
+    border: 1px solid red;
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase;
+}
+#kumar{
+    text-align: center;
+    border: 1px solid red;
+    display: block;
+    text-decoration: underline dotted;
+    text-decoration: line-through;
+    text-decoration: overline;
+    text-decoration: underline wavy;
+}
+h4{
+    text-indent: 30px;
+}
+#color{
+    color: blueviolet;
+    color: #0000ff;
+    color: rgb(255 ,0 , 0);
+     color: rgba(98, 0, 255,0.5);
+     color: hsl(360, 100%, 50%);
+     color: hsla(360, 100%, 50%,0.5);
+     background-color: rgb(255, 0, 111);
+}
